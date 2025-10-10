@@ -2,14 +2,76 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Welcome</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        animation: fadeIn 0.8s ease-in-out;
+    }
+
+    .container {
+        text-align: center;
+        background: #ffffff;
+        padding: 50px 70px;
+        border-radius: 18px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        animation: popIn 0.8s ease;
+    }
+
+    h1 {
+        color: #1565c0;
+        font-size: 32px;
+        margin-bottom: 40px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    button {
+        background: #1976d2;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        margin: 12px;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+        width: 200px;
+    }
+
+    button:hover {
+        background: #0d47a1;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes popIn {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+    }
+</style>
 </head>
-<body style="align-items:center; " >
-    <div style="display:grid; justify-content:center; align-items:center;">
-        <div><h1 style="color:red; font-weight:bold;">WelCome To Our WebSite</h1></div>
-        <div style="display:grid; justify-content:center; align-items:center;">
-        <a href="adminlogin.html"><button>Admin Login</button></a><br>
-        <a href="customerlogin.html"><button>Customer Login</button></a>
+<body>
+    <div class="container">
+        <h1><strong>Welcome To Our Website</strong></h1>
+        <div>
+            <a href="adminlogin.html"><button>Admin Login</button></a><br>
+            <a href="customerlogin.html"><button>Customer Login</button></a>
         </div>
     </div>
 </body>

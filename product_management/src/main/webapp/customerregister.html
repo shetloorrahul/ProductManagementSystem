@@ -2,28 +2,108 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Customer Registration</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        background: #ffffff;
+        padding: 40px 50px;
+        border-radius: 16px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        width: 400px;
+        animation: fadeIn 0.8s ease-in-out;
+    }
+
+    h2 {
+        text-align: center;
+        color: #1565c0;
+        margin-bottom: 25px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 600;
+        color: #333;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 18px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    input:focus {
+        border-color: #1976d2;
+        box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+    }
+
+    button {
+        background: #2e7d32;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    button:hover {
+        background: #1b5e20;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
 </head>
 <body>
-<form action="cregister" method="post">
-      
-         <label for="uname">User Name :</label><br>
-         <input type="text" id="uname" name="uname" size=50 required><br>
-         <label for="pass">Password :</label><br>
-         <input type="password" id="pass" name="pass" size=50 required><br>
-         
-         <label for="fname">First name  :</label><br>
-         <input type="text" id="fname" name="fname" required><br>
-         <label for="lname">Last name  :</label><br>
-         <input type="text" id="lname" name="lname" required><br>
-         
-         <label for="mid">Email Id :</label><br>
-         <input type="email" id="mid" name="mid" size=50 required><br>
-         <label for="phno">Phone Number :</label><br>
-         <input type="number" id="phno" name="phno" size=50 required><br>
-        
-         <button  style="width:200px; background-color:green;">Register</button>
-   
-      </form>
+    <div class="container">
+        <h2><strong>Customer Registration</strong></h2>
+        <form action="cregister" method="post">
+            <label for="uname">User Name :</label>
+            <input type="text" id="uname" name="uname" size="50" required>
+
+            <label for="pass">Password :</label>
+            <input type="password" id="pass" name="pass" size="50" required>
+
+            <label for="fname">First Name :</label>
+            <input type="text" id="fname" name="fname" required>
+
+            <label for="lname">Last Name :</label>
+            <input type="text" id="lname" name="lname" required>
+
+            <label for="mid">Email Id :</label>
+            <input type="email" id="mid" name="mid" size="50" required>
+
+            <label for="phno">Phone Number :</label>
+            <input type="number" id="phno" name="phno" size="50" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
 </body>
 </html>
